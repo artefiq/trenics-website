@@ -1,0 +1,197 @@
+@import "tailwindcss";
+
+/* Colours from the app's asset catalog (Trenics/Assets.xcassets) and its SwiftUI views:
+   primaryPurple, baseBGColor, cardBGColor, the Needs attention gradient, and iOS system colours.
+   Each has a light and a dark value. data-theme on <html> forces one; without it the system decides. */
+
+:root {
+  --page: #f7f7f9; /* baseBGColor */
+  --surface: #ffffff; /* cardBGColor */
+  --ink: #0b0b12; /* label */
+  --ink-soft: rgba(60, 60, 67, 0.68); /* secondaryLabel, a touch darker for contrast */
+  --hairline: rgba(60, 60, 67, 0.14);
+  --fill: rgba(118, 118, 128, 0.12); /* search bar, segmented control */
+  --purple: #5a4ecd; /* primaryPurple */
+  --purple-soft: #ecebf9; /* Summary card */
+  --purple-line: #c3bdf0;
+  --peach: #faf0ea; /* Next step card */
+  --peach-line: #f5c79d;
+  --orange: #ff9500;
+  --orange-soft: #fff0e0; /* app icon tile */
+  --good: #248a3d; /* systemGreen, accessible on white */
+  --bad: #d70015; /* systemRed, accessible on white */
+  --star: #ffcc00;
+  --glow-a: #d9d3f5; /* the texture behind the top of every screen */
+  --glow-b: #f6d3db;
+  --shadow: rgba(20, 16, 60, 0.08);
+  --on-purple: #ffffff;
+  color-scheme: light;
+}
+
+:root[data-theme="dark"] {
+  --page: #13121c;
+  --surface: #1f1e2d;
+  --ink: #f2f2f7;
+  --ink-soft: rgba(235, 235, 245, 0.66);
+  --hairline: rgba(235, 235, 245, 0.12);
+  --fill: rgba(118, 118, 128, 0.24);
+  --purple: #7b6fef;
+  --purple-soft: #25223f;
+  --purple-line: #4a4386;
+  --peach: #2e241f;
+  --peach-line: #6b4a2c;
+  --orange: #ff9f0a;
+  --orange-soft: #3a2a17;
+  --good: #30d158;
+  --bad: #ff453a;
+  --star: #ffd60a;
+  --glow-a: #2c2557;
+  --glow-b: #3e2233;
+  --shadow: rgba(0, 0, 0, 0.4);
+  --on-purple: #ffffff;
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --page: #13121c;
+    --surface: #1f1e2d;
+    --ink: #f2f2f7;
+    --ink-soft: rgba(235, 235, 245, 0.66);
+    --hairline: rgba(235, 235, 245, 0.12);
+    --fill: rgba(118, 118, 128, 0.24);
+    --purple: #7b6fef;
+    --purple-soft: #25223f;
+    --purple-line: #4a4386;
+    --peach: #2e241f;
+    --peach-line: #6b4a2c;
+    --orange: #ff9f0a;
+    --orange-soft: #3a2a17;
+    --good: #30d158;
+    --bad: #ff453a;
+    --star: #ffd60a;
+    --glow-a: #2c2557;
+    --glow-b: #3e2233;
+    --shadow: rgba(0, 0, 0, 0.4);
+    color-scheme: dark;
+  }
+}
+
+@theme inline {
+  --color-page: var(--page);
+  --color-surface: var(--surface);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-hairline: var(--hairline);
+  --color-fill: var(--fill);
+  --color-purple: var(--purple);
+  --color-purple-soft: var(--purple-soft);
+  --color-purple-line: var(--purple-line);
+  --color-peach: var(--peach);
+  --color-peach-line: var(--peach-line);
+  --color-orange: var(--orange);
+  --color-orange-soft: var(--orange-soft);
+  --color-good: var(--good);
+  --color-bad: var(--bad);
+  --color-star: var(--star);
+  --color-on-purple: var(--on-purple);
+  /* The Needs attention gradient's two ends, fixed in both themes. */
+  --color-iris: #6155f5;
+  --color-iris-deep: #39328f;
+  /* SF Pro on Apple devices, Inter (self-hosted) elsewhere. */
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", var(--font-inter), system-ui, sans-serif;
+  /* The app sets its big numbers in SF Pro Rounded. */
+  --font-rounded: ui-rounded, "SF Pro Rounded", -apple-system, var(--font-inter), system-ui, sans-serif;
+}
+
+html {
+  background: var(--page);
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--page);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  font-feature-settings: "ss01";
+}
+
+.font-rounded {
+  font-family: var(--font-rounded);
+}
+
+/* The soft lavender and pink glow at the top of every screen in the app (backgroundTexture). */
+.texture {
+  background:
+    radial-gradient(42% 70% at 12% 0%, var(--glow-a) 0%, transparent 70%),
+    radial-gradient(40% 65% at 52% -8%, var(--glow-b) 0%, transparent 72%),
+    radial-gradient(42% 70% at 92% 4%, var(--glow-a) 0%, transparent 70%);
+}
+
+.card {
+  background: var(--surface);
+  border-radius: 1.25rem;
+  box-shadow: 0 3px 12px var(--shadow);
+}
+
+.attention {
+  background: linear-gradient(135deg, #6155f5 0%, #39328f 100%);
+  box-shadow: 0 12px 30px rgba(57, 50, 143, 0.35);
+}
+
+/* Legal text */
+.prose-legal h2 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  margin-top: 2.5rem;
+  margin-bottom: 0.75rem;
+}
+.prose-legal p,
+.prose-legal li {
+  color: var(--ink-soft);
+  line-height: 1.7;
+}
+.prose-legal p + p {
+  margin-top: 0.75rem;
+}
+.prose-legal ul {
+  list-style: disc;
+  padding-left: 1.25rem;
+  margin: 0.75rem 0;
+}
+.prose-legal li + li {
+  margin-top: 0.5rem;
+}
+.prose-legal strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+.prose-legal a {
+  color: var(--purple);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+:focus-visible {
+  outline: 3px solid var(--purple);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Typing caret in the AI insight mockup. */
+@keyframes caret {
+  50% {
+    opacity: 0;
+  }
+}
+.caret {
+  animation: caret 1s steps(1) infinite;
+}
