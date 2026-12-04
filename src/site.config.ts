@@ -12,8 +12,7 @@ export const site = {
    * Must match the App Store seller name exactly. TODO: confirm.
    */
   publisher: "Trenics Team",
-  /** TODO: replace with the real support address once it exists. */
-  email: "support@example.com",
+  email: "trenics.app@gmail.com",
   /** Public URL of this site, used for social previews. Change when a custom domain is live. */
   url: "https://trenics.vercel.app",
   /** "soon" shows a Coming soon badge and no link. Switch to "appstore" (with ctaUrl) at launch. */
