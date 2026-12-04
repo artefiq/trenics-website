@@ -72,7 +72,7 @@ const features: Feature[] = [
     id: "accounts",
     eyebrow: "Multiple accounts",
     title: "Your own apps, your studio's, your client's.",
-    body: "Add as many App Store Connect keys as you need and switch between them from your profile. Each key stays in the iPhone's Keychain.",
+    body: "Add as many App Store Connect keys as you need and switch between them from your profile. Each key stays in the Keychain on your iPhone.",
     points: ["Any number of accounts", "Switch in one tap", "Remove an account and its key is gone"],
     screen: <AccountsScreen />,
     label: "The Profile page listing three App Store Connect accounts, switching between them.",

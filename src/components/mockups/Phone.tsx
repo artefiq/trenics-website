@@ -2,7 +2,7 @@
 
 import { useLayoutEffect, useRef, useState } from "react";
 
-// Screens are drawn at the iPhone's own size in points (402 × 874, iPhone 17 Pro) and scaled to fit,
+// Screens are drawn at the phone's own size in points (402 × 874, iPhone 17 Pro) and scaled to fit,
 // so every mockup keeps the app's real proportions at any width.
 const W = 402;
 const H = 874;
@@ -32,7 +32,8 @@ function StatusBar() {
 }
 
 /**
- * An iPhone with a screen inside. `width` is the size on first paint (before measuring);
+ * A generic phone with a screen inside. It has no Apple-specific details (no Dynamic Island, no buttons),
+ * as Apple's marketing guidelines ask of drawn devices. `width` is the size on first paint (before measuring);
  * the phone then fills its container up to that width.
  */
 export function Phone({
@@ -73,8 +74,6 @@ export function Phone({
         <div className="absolute top-0 left-0 origin-top-left" style={{ width: W, height: H, transform: `scale(${scale})` }} aria-hidden>
           {!bare && <div className="texture absolute inset-x-0 top-0 h-[360px]" />}
           {!bare && <StatusBar />}
-          {/* Dynamic Island */}
-          <div className={`absolute top-[11px] left-1/2 z-30 ${bare ? "hidden" : ""} h-[37px] w-[125px] -translate-x-1/2 rounded-full bg-black`} />
           <div className="relative h-full">{children}</div>
         </div>
       </div>

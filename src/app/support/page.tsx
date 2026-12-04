@@ -42,12 +42,12 @@ const faq: FaqItem[] = [
     ),
   },
   {
-    q: "Which iPhones get AI insights?",
+    q: "Which iPhone models get AI insights?",
     a: (
       <p>
-        Trenics runs on iPhones with iOS 26 or later. Summaries, next steps and review themes are written on the device by Apple&apos;s
+        Trenics runs on iPhone models with iOS 26 or later. Summaries, next steps and review themes are written on the device by Apple&apos;s
         Foundation Models, so they need an iPhone that supports Apple Intelligence, with Apple Intelligence turned on. On other
-        iPhones every number and chart still works, with a short note where the summary would be.
+        iPhone models every number and chart still works, with a short note where the summary would be.
       </p>
     ),
   },

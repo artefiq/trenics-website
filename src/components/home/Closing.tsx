@@ -9,7 +9,7 @@ import { Sym, type SymName } from "../mockups/bits";
 const requirements: { icon: SymName; title: string; body: string }[] = [
   { icon: "iphone", title: "iPhone with iOS 26", body: "Or later." },
   { icon: "key", title: "An App Store Connect API key", body: "With the Admin role, so Trenics can request analytics reports." },
-  { icon: "sparkles", title: "Apple Intelligence for AI insights", body: "On other iPhones you still get every number and chart." },
+  { icon: "sparkles", title: "Apple Intelligence for AI insights", body: "On other iPhone models you still get every number and chart." },
 ];
 
 export function Requirements() {
