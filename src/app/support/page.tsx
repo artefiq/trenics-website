@@ -22,7 +22,7 @@ const faq: FaqItem[] = [
           <li>Download the <strong>.p8</strong> file. Apple only lets you download it once, so keep it somewhere safe.</li>
           <li>Copy the <strong>Issuer ID</strong> (at the top of the page) and the <strong>Key ID</strong> shown next to your new key.</li>
         </ul>
-        <p>In Trenics, enter the Issuer ID, the Key ID and the contents of the .p8 file. The in-app guide walks through each step with pictures.</p>
+        <p>In Trenics, enter the Issuer ID, the Key ID and the contents of the .p8 file. The in-app guide walks through each step.</p>
       </>
     ),
   },
@@ -42,12 +42,21 @@ const faq: FaqItem[] = [
     ),
   },
   {
-    q: "Which iPhones get AI insights?",
+    q: "Which devices does it work on?",
     a: (
       <p>
-        Trenics runs on iPhones with iOS 26 or later. Summaries, next steps and review themes are written on the device by Apple&apos;s
+        Trenics is made for iPhone and needs iOS 26 or later. You also need an App Store Connect API key from a developer account,
+        or you can look around with the sample data first.
+      </p>
+    ),
+  },
+  {
+    q: "Which iPhone models get AI insights?",
+    a: (
+      <p>
+        Trenics runs on iPhone models with iOS 26 or later. Summaries, next steps and review themes are written on the device by Apple&apos;s
         Foundation Models, so they need an iPhone that supports Apple Intelligence, with Apple Intelligence turned on. On other
-        iPhones every number and chart still works, with a short note where the summary would be.
+        iPhone models every number and chart still works, with a short note where the summary would be.
       </p>
     ),
   },
@@ -74,8 +83,10 @@ const faq: FaqItem[] = [
     q: "How do I translate a review?",
     a: (
       <p>
-        On the Reviews page, tap <strong>Translate to English</strong> on a review written in another language. Translation uses Apple&apos;s
-        on-device Translation framework. The first time, iOS may ask to download the language so it can translate offline.
+        On the Reviews page, tap the translate button next to <strong>Themes &amp; Reviews</strong>. Reviews and themes written in
+        other languages switch to English, marked <strong>Translated to English</strong>; tap it again for the originals. Translation
+        uses Apple&apos;s on-device Translation framework. The first time, iOS may ask to download the language so it can translate
+        offline.
       </p>
     ),
   },

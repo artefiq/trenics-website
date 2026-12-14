@@ -38,7 +38,7 @@ const steps: { icon: SymName; title: string; body: string }[] = [
   {
     icon: "lock",
     title: "Add it to Trenics",
-    body: "Enter the Issuer ID, the Key ID and the contents of the .p8 file. The private key goes straight into your iPhone's Keychain.",
+    body: "Enter the Issuer ID, the Key ID and the contents of the .p8 file. The private key goes straight into the Keychain on your iPhone.",
   },
   {
     icon: "chart",

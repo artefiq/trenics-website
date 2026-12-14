@@ -24,8 +24,8 @@ export function Footer() {
         </nav>
       </div>
       <div className="mx-auto max-w-6xl px-4 pb-8 text-xs leading-relaxed text-ink-soft sm:px-6">
-        © {site.copyrightYear} {site.publisher}. Trenics is not affiliated with Apple. Apple, iPhone, App Store and App Store
-        Connect are trademarks of Apple Inc.
+        © {site.copyrightYear} {site.publisher}. Trenics is not made or endorsed by Apple. Apple, iPhone, App Store, App Store Connect,
+        Apple Intelligence and TestFlight are trademarks of Apple Inc., registered in the U.S. and other countries and regions.
       </div>
     </footer>
   );
