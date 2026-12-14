@@ -46,7 +46,8 @@ export default function PrivacyPage() {
             </li>
             <li>
               <strong>Your App Store data.</strong> Reports, reviews and app icons fetched from Apple are cached on the device so the
-              app doesn&apos;t download them again every time you open it. Cached reports are kept for a day and icons for a week.
+              app doesn&apos;t download them again every time you open it. Reports are fetched again after a day and icons after a
+              week, and anything not used for 30 days is deleted when the app opens.
             </li>
             <li>
               <strong>Your preferences</strong>, such as dark mode.
@@ -75,6 +76,15 @@ export default function PrivacyPage() {
           <h2>Sample data</h2>
           <p>&ldquo;Try with sample data&rdquo; uses made-up apps built into Trenics. It never contacts App Store Connect.</p>
 
+          <h2>Crash reports and beta testing</h2>
+          <p>
+            You may choose, in your iPhone&apos;s settings, to share crash and usage data with app developers through Apple. That
+            data is anonymous and comes to us only through Apple. If you test a beta of Trenics through Apple&apos;s TestFlight,
+            Apple may share with us crash reports, your device model and iOS version, any feedback you send, and the name and email
+            address you use for TestFlight. We use this only to fix problems and improve the app, and you can ask us to delete it by
+            emailing <a href={`mailto:${site.email}`}>{site.email}</a>.
+          </p>
+
           <h2>This website</h2>
           <p>
             This website has no analytics, no advertising, no cookies and no forms. It is a static site hosted on Vercel, which, like
@@ -83,7 +93,10 @@ export default function PrivacyPage() {
           </p>
 
           <h2>Children</h2>
-          <p>Trenics is a tool for App Store developers and is not directed at children.</p>
+          <p>
+            Trenics is rated 4+ on the App Store. It is a tool for App Store developers and is not directed at children. It does not
+            collect personal information from anyone, including children.
+          </p>
 
           <h2>Changes</h2>
           <p>If this policy changes, the new version will be published on this page with a new date.</p>

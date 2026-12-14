@@ -63,7 +63,7 @@ const features: Feature[] = [
     id: "insights",
     eyebrow: "AI insights",
     title: "Numbers, then what they mean, then what to do.",
-    body: "Every page ends with a summary of what changed and a next step you can act on. Apple's Foundation Models write them on your iPhone, so your numbers never go to an AI service.",
+    body: "Every page opens with a summary of what changed and a next step you can act on. Apple's Foundation Models write them on your iPhone, so your numbers never go to an AI service.",
     points: ["Summaries and findings in plain language", "A suggested next step for each metric", "Runs on your iPhone, not on a server"],
     screen: <InsightScreen />,
     label: "An AI summary explaining that impressions dropped after version 4.1, with a suggested next step.",

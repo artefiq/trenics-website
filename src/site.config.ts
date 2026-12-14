@@ -14,7 +14,7 @@ export const site = {
   publisher: "Trenics Team",
   email: "trenics.app@gmail.com",
   /** Public URL of this site, used for social previews. Change when a custom domain is live. */
-  url: "https://trenics.vercel.app",
+  url: "https://trenics-website.vercel.app",
   /** "soon" shows a Coming soon label and no link. Switch to "appstore" (with ctaUrl) at launch. */
   ctaKind: "soon" as CtaKind,
   ctaUrl: "",
@@ -24,7 +24,7 @@ export const site = {
    * Use it unmodified. Leave empty before launch.
    */
   appStoreBadge: "",
-  privacyEffectiveDate: "3 December 2026",
+  privacyEffectiveDate: "14 December 2026",
   copyrightYear: 2026,
   appleEulaUrl: "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
   applePrivacyUrl: "https://www.apple.com/legal/privacy/",
