@@ -4,6 +4,7 @@ import { Features } from "@/components/home/Features";
 import { HowItWorks } from "@/components/home/HowItWorks";
 import { Privacy } from "@/components/home/Privacy";
 import { FinalCta, Requirements } from "@/components/home/Closing";
+import { Team } from "@/components/home/Team";
 
 export default function Home() {
   return (
@@ -14,6 +15,7 @@ export default function Home() {
       <HowItWorks />
       <Privacy />
       <Requirements />
+      <Team />
       <FinalCta />
     </>
   );
