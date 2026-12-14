@@ -3,6 +3,13 @@
 
 export type CtaKind = "soon" | "testflight" | "appstore";
 
+export type TeamMember = {
+  name: string;
+  fullName: string;
+  /** Where the name links in the footer. */
+  url?: string;
+};
+
 export const site = {
   appName: "Trenics",
   /** Shown in copy. */
@@ -24,6 +31,29 @@ export const site = {
    * Use it unmodified. Leave empty before launch.
    */
   appStoreBadge: "",
+  /** The people who made Trenics, credited in the footer. */
+  members: [
+    {
+      name: "Aline",
+      fullName: "Agatha Paskaline",
+      url: "https://www.linkedin.com/in/agatha-paskaline/",
+    },
+    {
+      name: "Adi",
+      fullName: "Adi Artha Wibawa",
+      url: "https://www.linkedin.com/in/adi-artha-wibawa/",
+    },
+    {
+      name: "Ryan",
+      fullName: "Ida Bagus Putu Ryan Paramasatya Putra",
+      url: "https://www.linkedin.com/in/ida-bagus-putu-ryan-paramasatya-putra-414913250/",
+    },
+    {
+      name: "Taufiq",
+      fullName: "Ahmad Taufiq Hidayat",
+      url: "https://www.linkedin.com/in/ataufiqh/",
+    },
+  ] as TeamMember[],
   privacyEffectiveDate: "14 December 2026",
   copyrightYear: 2026,
   appleEulaUrl: "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
