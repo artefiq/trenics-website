@@ -23,6 +23,24 @@ export function Footer() {
           <a href={`mailto:${site.email}`} className="font-medium break-all hover:text-purple">{site.email}</a>
         </nav>
       </div>
+      {site.members.length > 0 && (
+        <p className="mx-auto max-w-6xl px-4 pb-3 text-sm text-ink-soft sm:px-6">
+          Made by{" "}
+          {site.members.map((m, i) => (
+            <span key={m.name}>
+              {m.url ? (
+                <a href={m.url} target="_blank" rel="noopener noreferrer" title={m.fullName} className="font-medium text-ink hover:text-purple">
+                  {m.name}
+                </a>
+              ) : (
+                <span className="font-medium text-ink">{m.name}</span>
+              )}
+              {i < site.members.length - 2 ? ", " : i === site.members.length - 2 ? " and " : ""}
+            </span>
+          ))}{" "}
+          at the Apple Developer Academy.
+        </p>
+      )}
       <div className="mx-auto max-w-6xl px-4 pb-8 text-xs leading-relaxed text-ink-soft sm:px-6">
         © {site.copyrightYear} {site.publisher}. Trenics is not made or endorsed by Apple. Apple, iPhone, App Store, App Store Connect,
         Apple Intelligence and TestFlight are trademarks of Apple Inc., registered in the U.S. and other countries and regions.

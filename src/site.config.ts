@@ -6,11 +6,8 @@ export type CtaKind = "soon" | "testflight" | "appstore";
 export type TeamMember = {
   name: string;
   fullName: string;
-  role: string;
-  /** Square-ish portrait in public/team/, the same drawings as the Yo! Mamma site. */
-  avatar: string;
-  linkedin?: string;
-  github?: string;
+  /** Where the name links in the footer. */
+  url?: string;
 };
 
 export const site = {
@@ -34,37 +31,27 @@ export const site = {
    * Use it unmodified. Leave empty before launch.
    */
   appStoreBadge: "",
-  /** The people who made Trenics. Leave empty to hide the team section on the home page. */
+  /** The people who made Trenics, credited in the footer. */
   members: [
     {
       name: "Aline",
       fullName: "Agatha Paskaline",
-      role: "Design lead",
-      avatar: "/team/aline.png",
-      linkedin: "https://www.linkedin.com/in/agatha-paskaline/",
+      url: "https://www.linkedin.com/in/agatha-paskaline/",
     },
     {
       name: "Adi",
       fullName: "Adi Artha Wibawa",
-      role: "UI/UX designer",
-      avatar: "/team/adi.png",
-      linkedin: "https://www.linkedin.com/in/adi-artha-wibawa/",
+      url: "https://www.linkedin.com/in/adi-artha-wibawa/",
     },
     {
       name: "Ryan",
       fullName: "Ida Bagus Putu Ryan Paramasatya Putra",
-      role: "Developer",
-      avatar: "/team/ryan.png",
-      linkedin: "https://www.linkedin.com/in/ida-bagus-putu-ryan-paramasatya-putra-414913250/",
-      github: "https://github.com/GustuRyan",
+      url: "https://www.linkedin.com/in/ida-bagus-putu-ryan-paramasatya-putra-414913250/",
     },
     {
       name: "Taufiq",
       fullName: "Ahmad Taufiq Hidayat",
-      role: "Developer",
-      avatar: "/team/taufiq.png",
-      linkedin: "https://www.linkedin.com/in/ataufiqh/",
-      github: "https://github.com/artefiq",
+      url: "https://www.linkedin.com/in/ataufiqh/",
     },
   ] as TeamMember[],
   privacyEffectiveDate: "14 December 2026",
