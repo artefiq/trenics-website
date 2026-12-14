@@ -23,8 +23,8 @@ export const site = {
   /** Public URL of this site, used for social previews. Change when a custom domain is live. */
   url: "https://trenics-website.vercel.app",
   /** "soon" shows a Coming soon label and no link. Switch to "appstore" (with ctaUrl) at launch. */
-  ctaKind: "soon" as CtaKind,
-  ctaUrl: "",
+  ctaKind: "testflight" as CtaKind,
+  ctaUrl: "https://testflight.apple.com/join/kpEwfweX",
   /**
    * At launch: Apple's official "Download on the App Store" badge, downloaded from
    * https://toolbox.marketingtools.apple.com/app-store/ and saved in public/, e.g. "/brand/app-store-badge.svg".
@@ -59,6 +59,13 @@ export const site = {
   appleEulaUrl: "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
   applePrivacyUrl: "https://www.apple.com/legal/privacy/",
 };
+
+/** The sentence above the closing button. */
+export const ctaBlurb = {
+  soon: "Trenics is coming soon to the App Store for iPhone.",
+  testflight: "Trenics is in public beta on TestFlight for iPhone. Try it before it reaches the App Store.",
+  appstore: "Trenics is free on the App Store for iPhone.",
+}[site.ctaKind];
 
 export const ctaLabel = {
   soon: "Coming soon to the App Store",
