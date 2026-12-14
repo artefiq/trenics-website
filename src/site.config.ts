@@ -9,9 +9,9 @@ export const site = {
   team: "Trenics Team",
   /**
    * The legal publisher: the name on the Apple developer account that ships the app.
-   * Must match the App Store seller name exactly. TODO: confirm.
+   * Must match the App Store seller name exactly.
    */
-  publisher: "Trenics Team",
+  publisher: "AHMAD TAUFIQ HIDAYAT",
   email: "trenics.app@gmail.com",
   /** Public URL of this site, used for social previews. Change when a custom domain is live. */
   url: "https://trenics-website.vercel.app",
