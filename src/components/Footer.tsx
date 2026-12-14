@@ -29,16 +29,16 @@ export function Footer() {
           {site.members.map((m, i) => (
             <span key={m.name}>
               {m.url ? (
-                <a href={m.url} target="_blank" rel="noopener noreferrer" title={m.fullName} className="font-medium text-ink hover:text-purple">
-                  {m.name}
+                <a href={m.url} target="_blank" rel="noopener noreferrer" className="font-medium text-ink hover:text-purple">
+                  {m.fullName}
                 </a>
               ) : (
-                <span className="font-medium text-ink">{m.name}</span>
+                <span className="font-medium text-ink">{m.fullName}</span>
               )}
               {i < site.members.length - 2 ? ", " : i === site.members.length - 2 ? " and " : ""}
             </span>
-          ))}{" "}
-          at the Apple Developer Academy.
+          ))}
+          .
         </p>
       )}
       <div className="mx-auto max-w-6xl px-4 pb-8 text-xs leading-relaxed text-ink-soft sm:px-6">
