@@ -9,7 +9,35 @@ export const metadata: Metadata = {
   description: "Help setting up Trenics: creating an App Store Connect API key, when your numbers appear, AI insights, accounts and your data.",
 };
 
+const betaFaq: FaqItem[] =
+  site.ctaKind === "testflight" && site.ctaUrl
+    ? [
+        {
+          q: "How do I join the beta?",
+          a: (
+            <>
+              <p>
+                Trenics is in public beta on TestFlight, Apple&apos;s app for testing apps before they reach the App Store.
+              </p>
+              <ul>
+                <li>Install <strong>TestFlight</strong> from the App Store on your iPhone (iOS 26 or later).</li>
+                <li>
+                  Open the{" "}
+                  <a href={site.ctaUrl} target="_blank" rel="noopener noreferrer">
+                    beta link
+                  </a>{" "}
+                  on your iPhone and tap <strong>Accept</strong>, then <strong>Install</strong>.
+                </li>
+                <li>To send feedback, take a screenshot in Trenics and tap <strong>Share Beta Feedback</strong>, or email us.</li>
+              </ul>
+            </>
+          ),
+        },
+      ]
+    : [];
+
 const faq: FaqItem[] = [
+  ...betaFaq,
   {
     q: "How do I create an App Store Connect API key?",
     a: (

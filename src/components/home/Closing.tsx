@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { motion } from "motion/react";
 import { CtaButton } from "../CtaButton";
+import { ctaBlurb } from "@/site.config";
 import { Reveal, easeOut } from "../motion";
 import { Sym, type SymName } from "../mockups/bits";
 
@@ -74,7 +75,7 @@ export function FinalCta() {
               <span className="block text-white/70">Start knowing what to fix.</span>
             </h2>
             <p className="mt-4 max-w-xl text-lg text-white/80">
-              Trenics is coming soon to the App Store for iPhone. Made by developers who ship on the App Store too.
+              {ctaBlurb} Made by developers who ship on the App Store too.
             </p>
           </div>
           <CtaButton tone="light" />
