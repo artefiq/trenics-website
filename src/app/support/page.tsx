@@ -171,6 +171,11 @@ export default function SupportPage() {
                 {site.email}
               </a>
               . Tell us your iPhone model and iOS version, and what you were trying to do. Please never send your .p8 key.
+              Enjoying Trenics? A{" "}
+              <a href={site.ctaUrl} target="_blank" rel="noopener noreferrer" className="font-medium text-purple underline underline-offset-2">
+                rating or review on the App Store
+              </a>{" "}
+              really helps.
             </p>
           </div>
           <CopyEmail email={site.email} />

@@ -22,15 +22,18 @@ export const site = {
   email: "trenics.app@gmail.com",
   /** Public URL of this site, used for social previews. Change when a custom domain is live. */
   url: "https://trenics-website.vercel.app",
-  /** "soon" shows a Coming soon label and no link. Switch to "appstore" (with ctaUrl) at launch. */
-  ctaKind: "testflight" as CtaKind,
-  ctaUrl: "https://testflight.apple.com/join/kpEwfweX",
+  /**
+   * The App Store listing (Apple ID 6846949420 in App Store Connect). Was the public TestFlight beta
+   * (https://testflight.apple.com/join/kpEwfweX) until launch.
+   */
+  ctaKind: "appstore" as CtaKind,
+  ctaUrl: "https://apps.apple.com/app/id6846949420",
   /**
    * At launch: Apple's official "Download on the App Store" badge, downloaded from
    * https://toolbox.marketingtools.apple.com/app-store/ and saved in public/, e.g. "/brand/app-store-badge.svg".
    * Use it unmodified. Leave empty before launch.
    */
-  appStoreBadge: "",
+  appStoreBadge: "/brand/app-store-badge.svg",
   /** The people who made Trenics, credited in the footer. */
   members: [
     {
@@ -54,7 +57,8 @@ export const site = {
       url: "https://www.linkedin.com/in/ataufiqh/",
     },
   ] as TeamMember[],
-  privacyEffectiveDate: "14 December 2026",
+  /** Launch day: the policy's beta section moved to the past tense. */
+  privacyEffectiveDate: "16 December 2026",
   copyrightYear: 2026,
   appleEulaUrl: "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
   applePrivacyUrl: "https://www.apple.com/legal/privacy/",
@@ -70,5 +74,5 @@ export const ctaBlurb = {
 export const ctaLabel = {
   soon: "Coming soon to the App Store",
   testflight: "Join the beta on TestFlight",
-  appstore: "Available on the App Store",
+  appstore: "Download on the App Store",
 }[site.ctaKind];
