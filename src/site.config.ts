@@ -57,8 +57,8 @@ export const site = {
       url: "https://www.linkedin.com/in/ataufiqh/",
     },
   ] as TeamMember[],
-  /** Set to launch day when this goes live: the policy's beta section changed. */
-  privacyEffectiveDate: "15 December 2026",
+  /** Launch day: the policy's beta section moved to the past tense. */
+  privacyEffectiveDate: "16 December 2026",
   copyrightYear: 2026,
   appleEulaUrl: "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
   applePrivacyUrl: "https://www.apple.com/legal/privacy/",
