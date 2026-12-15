@@ -28,6 +28,8 @@ export const site = {
    */
   ctaKind: "appstore" as CtaKind,
   ctaUrl: "https://apps.apple.com/app/id6846949420",
+  /** The app's Apple ID in App Store Connect, for Safari's Smart App Banner on iPhone. Shown only once the app is live. */
+  appStoreId: "6846949420",
   /**
    * At launch: Apple's official "Download on the App Store" badge, downloaded from
    * https://toolbox.marketingtools.apple.com/app-store/ and saved in public/, e.g. "/brand/app-store-badge.svg".
