@@ -31,6 +31,11 @@ export const site = {
   /** The app's Apple ID in App Store Connect, for Safari's Smart App Banner on iPhone. Shown only once the app is live. */
   appStoreId: "6846949420",
   /**
+   * The App Store QR code from Apple's Marketing Tools (it opens https://apple.co/4fzz8DJ, the Trenics listing).
+   * Shown next to the closing badge on computers, where a visitor can scan it with their iPhone.
+   */
+  appStoreQr: "/brand/app-store-qr.png",
+  /**
    * At launch: Apple's official "Download on the App Store" badge, downloaded from
    * https://toolbox.marketingtools.apple.com/app-store/ and saved in public/, e.g. "/brand/app-store-badge.svg".
    * Use it unmodified. Leave empty before launch.

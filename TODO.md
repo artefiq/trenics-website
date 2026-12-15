@@ -8,6 +8,6 @@ Most values live in `src/site.config.ts`.
 - [ ] **App Store Connect URLs**: the site is live at `https://trenics-website.vercel.app/` (Marketing), `/support` (Support) and `/privacy` (Privacy Policy). These are in the app repo's `docs/release.md` and `app-store/LISTING.md`.
 - [ ] **Custom domain**: if one is added, point it at the Vercel project, set `url`, and update the App Store Connect URLs.
 - [x] **At launch, also** (from the Yo! Mamma launch), in the same PR: the TestFlight sentence in the privacy policy is in the past tense, the support page asks for a rating or review, and the footer's trademark line still names TestFlight because the privacy policy does.
-- [ ] **App Store QR**: once the app is live, download its QR from Apple's [App Store Marketing Tools](https://toolbox.marketingtools.apple.com/app-store/) and show it next to the badge on desktop, as Yo! Mamma plans to.
+- [x] **App Store QR** (16 Dec 2026): the QR from Apple's [App Store Marketing Tools](https://toolbox.marketingtools.apple.com/app-store/) is in `public/brand/app-store-qr.png` (it opens `https://apple.co/4fzz8DJ`), shown next to the closing badge on computers only.
 - [ ] **Privacy policy**: if the app's behaviour changes, update `src/app/privacy/page.tsx`, `docs/privacy.md` in the app repo, and `privacyEffectiveDate`.
 - [ ] **Stats**: recheck `src/content/stats.ts` when Apple publishes new App Store figures (usually each June).
