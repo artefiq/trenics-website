@@ -79,10 +79,10 @@ export default function PrivacyPage() {
           <h2>Crash reports and beta testing</h2>
           <p>
             You may choose, in your iPhone&apos;s settings, to share crash and usage data with app developers through Apple. That
-            data is anonymous and comes to us only through Apple. If you test a beta of Trenics through Apple&apos;s TestFlight,
-            Apple may share with us crash reports, your device model and iOS version, any feedback you send, and the name and email
-            address you use for TestFlight. We use this only to fix problems and improve the app, and you can ask us to delete it by
-            emailing <a href={`mailto:${site.email}`}>{site.email}</a>.
+            data is anonymous and comes to us only through Apple. Before launch, Trenics was tested through Apple&apos;s TestFlight;
+            if you took part, Apple may have shared with us crash reports, your device model and iOS version, any feedback you sent,
+            and the name and email address you used for TestFlight. We used this only to fix problems and improve the app, and you
+            can ask us to delete it by emailing <a href={`mailto:${site.email}`}>{site.email}</a>.
           </p>
 
           <h2>This website</h2>
