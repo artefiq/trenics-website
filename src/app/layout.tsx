@@ -27,6 +27,8 @@ export const metadata: Metadata = {
   },
   twitter: { card: "summary_large_image" },
   creator: site.team,
+  // Safari on iPhone shows a "Get" or "Open" banner for the app at the top of every page.
+  ...(site.ctaKind === "appstore" && site.appStoreId ? { itunes: { appId: site.appStoreId } } : {}),
 };
 
 export const viewport: Viewport = {
