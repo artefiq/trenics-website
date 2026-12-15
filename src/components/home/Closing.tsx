@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { motion } from "motion/react";
 import { CtaButton } from "../CtaButton";
-import { ctaBlurb } from "@/site.config";
+import { ctaBlurb, site } from "@/site.config";
 import { Reveal, easeOut } from "../motion";
 import { Sym, type SymName } from "../mockups/bits";
 
@@ -78,7 +78,23 @@ export function FinalCta() {
               {ctaBlurb} Made by developers who ship on the App Store too.
             </p>
           </div>
-          <CtaButton tone="light" />
+          <div className="flex flex-col items-start gap-4 md:items-center">
+            <CtaButton tone="light" />
+            {site.ctaKind === "appstore" && site.appStoreQr && (
+              // Only on devices with a mouse or trackpad: on a phone, the badge itself is the way in.
+              <div className="hidden items-center gap-3 rounded-2xl bg-white/12 p-2 pr-4 ring-1 ring-white/20 pointer-fine:flex">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src={site.appStoreQr}
+                  alt="QR code that opens Trenics on the App Store"
+                  width={80}
+                  height={80}
+                  className="rounded-lg bg-white"
+                />
+                <p className="max-w-[8rem] text-xs leading-snug text-white/80">Scan with your iPhone camera to get Trenics.</p>
+              </div>
+            )}
+          </div>
         </div>
       </Reveal>
     </section>
